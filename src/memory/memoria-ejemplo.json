@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "antecedentes": [
+    {
+      "tipo": "proyecto",
+      "titulo": "Panel de ventas de práctica",
+      "detalle": "Preparé un panel con datos ficticios y revisé las ventas por mes.",
+      "herramientas": "Excel",
+      "practica": "Durante estudios",
+      "fuente": "Ejemplo ficticio · Informe de taller, página 1. Preparé el panel mensual de ventas en Excel."
+    },
+    {
+      "tipo": "competencia",
+      "clase": "tecnica",
+      "titulo": "Excel",
+      "detalle": "Agrupé datos por mes con tablas dinámicas.",
+      "contexto": "Panel de ventas de práctica",
+      "origen": "Estudios",
+      "practica": "Durante estudios",
+      "fuente": "Ejemplo ficticio · Informe de taller, página 2. Agrupé los meses con una tabla dinámica de Excel."
+    },
+    {
+      "tipo": "estudio",
+      "titulo": "Taller de analítica",
+      "detalle": "Estudié conceptos de medición de campañas.",
+      "fuente": "Ejemplo ficticio · Apuntes del taller. Revisé cómo se mide una campaña."
+    },
+    {
+      "tipo": "competencia",
+      "clase": "tecnica",
+      "titulo": "Google Tag Manager",
+      "detalle": "Estudié la función de las etiquetas de seguimiento.",
+      "contexto": "Taller de analítica",
+      "origen": "Estudios",
+      "practica": "Solo teoría",
+      "fuente": "Ejemplo ficticio · Cuaderno del taller. Vimos el concepto de etiquetas en Google Tag Manager sin ejercitarlo."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+.appHeader {
+  border-bottom: 1px solid var(--line);
+  background: var(--rail);
+}
+.topBar {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) auto minmax(196px, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: 66px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 23px;
+  font-weight: 690;
+  letter-spacing: -0.05em;
+}
+.brand img {
+  width: 34px;
+}
+.mainNav,
+.topTools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.topTools {
+  justify-content: flex-end;
+}
+.mainNav a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 13px;
+  border-radius: 9px;
+  color: var(--secondary);
+  font-weight: 570;
+}
+.mainNav a[aria-current],
+.topTools .local[aria-current] {
+  background: var(--tint);
+  color: var(--accent);
+}
+.mainNav a:hover,
+.topTools .local:hover,
+.icon:hover {
+  background: var(--raised);
+  color: var(--text);
+}
+.topTools .local {
+  min-height: 42px;
+  padding-inline: 8px;
+}
+.local svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+.flowHeading {
+  padding-block: 24px 22px;
+}
+.flowHeading p {
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+.flowSteps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+.flowSteps li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 550;
+}
+.flowSteps li[aria-current] {
+  border-color: var(--accent);
+  background: var(--tint);
+  color: var(--accent);
+}
+.flowSteps span {
+  display: grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: var(--raised);
+  font-size: 11px;
+}
+.flowCard {
+  display: grid;
+  gap: 10px;
+}
+.flowActions,
+.reviewHeader,
+.reviewTools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.flowActions {
+  margin-block: 8px;
+}
+.flowOptions,
+.offerExtras,
+.reviewOption {
+  margin-top: 12px;
+}
+.flowOptions,
+.offerExtras {
+  padding-inline: 14px;
+}
+.flowOptions,
+.reviewOption {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding-inline: 12px;
+}
+.flowOptions[open],
+.reviewOption[open] {
+  padding-bottom: 12px;
+}
+.offerExtras .subtle {
+  margin-top: 4px;
+}
+.offerSources {
+  margin-bottom: 8px;
+}
+.offerSources summary,
+.offerExtras summary,
+.flowOptions summary,
+.reviewOption summary {
+  color: var(--secondary);
+}
+.sample {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.sample:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.cvReview {
+  overflow-wrap: anywhere;
+}
+.cvReview > .subtle {
+  margin-bottom: 8px;
+}
+.reviewHeader p {
+  margin-top: 4px;
+}
+.reviewTools {
+  margin-top: 14px;
+}
+.downloadActions {
+  display: flex;
+  gap: 8px;
+}
+.downloadActions .btn {
+  min-width: 100px;
+}
+@media (max-width: 730px) {
+  .topBar {
+    width: calc(100% - 24px);
+    grid-template-columns: 1fr auto;
+    gap: 0 8px;
+    padding-block: 7px;
+  }
+  .mainNav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 0.97fr 0.87fr 1.16fr;
+    gap: 2px;
+  }
+  .mainNav a {
+    min-width: 0;
+    gap: 5px;
+    padding-inline: 3px;
+    font-size: 13px;
+  }
+  .mainNav svg.lucide {
+    width: 15px;
+    height: 15px;
+  }
+  .topTools {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .shell .content {
+    width: calc(100% - 24px);
+  }
+  .shell .hero {
+    min-height: 0;
+    padding-block: 24px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+  .flowHeading {
+    padding-block: 18px;
+  }
+  .flowSteps {
+    margin-bottom: 13px;
+    gap: 5px;
+  }
+  .flowSteps li {
+    font-size: 12px;
+    padding: 4px 7px;
+    gap: 4px;
+  }
+  .shell h1 {
+    font-size: clamp(25px, 7vw, 32px);
+  }
+  .shell h2 {
+    font-size: 17px;
+  }
+  .shell .box {
+    padding: 14px;
+    border-radius: 13px;
+  }
+  .generator .tabs {
+    justify-content: space-between;
+    gap: 3px;
+    margin: 2px 0 12px;
+  }
+  .generator .tabs button {
+    font-size: 12px;
+    gap: 4px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 1px 5px;
+  }
+  .generator .writing textarea {
+    font-size: 16px;
+    padding: 12px;
+    min-height: 136px;
+  }
+  .generator .writing > div {
+    padding: 4px 8px 8px;
+  }
+  .generator .paste {
+    font-size: 11px;
+    padding: 8px 6px;
+    gap: 4px;
+  }
+  .generator .counter {
+    margin: 0;
+    font-size: 11px;
+  }
+  .generator .bottomRow {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .flowActions .btn,
+  .downloadActions {
+    width: 100%;
+  }
+  .downloadActions .btn {
+    flex: 1;
+    min-width: 0;
+  }
+  .shell .privacy {
+    font-size: 12px;
+  }
+}
+@media (max-width: 350px) {
+  .topTools {
+    gap: 0;
+  }
+  .topTools .local {
+    gap: 5px;
+    font-size: 11px;
+  }
+}

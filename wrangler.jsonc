@@ -1,0 +1,8 @@
+{
+ "name":"cvinfi",
+ "main":"worker/index.ts",
+ "compatibility_date":"2026-06-01",
+ "workers_dev":false,
+ "assets":{"not_found_handling":"single-page-application","run_worker_first":["/api/*"]},
+ "ratelimits":[{"name":"AI_LIMIT","namespace_id":"1001","simple":{"limit":4,"period":60}}]
+}
